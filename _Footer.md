@@ -1,1 +1,1 @@
-[HOME](https://github.com/jamilul93/Health-tracker/wiki) | authors: [Mazhar](https://github.com/MAZHAR1807102) , [Jamilul](https://github.com/jamilul93) 
+[HOME](https://github.com/jamilul93/Health-tracker/wiki) |#  Authors: [Mazhar](https://github.com/MAZHAR1807102) & [Jamilul](https://github.com/jamilul93) 
