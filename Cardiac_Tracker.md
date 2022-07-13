@@ -1,1 +1,0 @@
-[Home](https://github.com/jamilul93/Health-tracker/wiki)
