@@ -1,5 +1,11 @@
 Consider the situation of someone who needs to monitor their blood pressure and heart rate data. Make a simple, attractive, intuitive, Android mobile app to track this data. 
 
+### Health Tracker apps that can:
+ 
+1) assist individuals in monitoring their own health conditions, such as heart disease, diabetes, pregnancy, mental health, and more
+2) allow healthcare providers to share and report on a patient's personal health records remotely, and 
+3) help keep track of medications
+
 # The App contains:
 
 *  date measured (presented in dd-mm-yyyy format)
